@@ -1,0 +1,11 @@
+{
+  "magic_powder_use": {
+    "sounds": [
+      {
+        "name": "aramtest-mod:magic_powder_use",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.aramtest-mod.magic_powder_use"
+  }
+}

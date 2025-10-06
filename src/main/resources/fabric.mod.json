@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "aramtest-mod",
+	"version": "${version}",
+	"name": "aramtest mod",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Aramyang"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/aramtest-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "aramtest.modid.AramtestModInitializer"
+		],
+		"client": [
+          "aramtest.modid.AramtestModClient"
+		]
+	},
+	"mixins": [
+      "aramtest-mod.mixins.json",
+		{
+			"config": "aramtest-mod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
